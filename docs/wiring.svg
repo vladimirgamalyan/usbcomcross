@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title>usbcomcross wiring: jumpers on the Waveshare RP2040-Zero</title>
+
+  <rect x="0.5" y="0.5" width="999" height="559" rx="12" fill="#ffffff" stroke="#dee2e6"/>
+
+  <text x="40" y="46" font-size="21" font-weight="700" fill="#212529">usbcomcross wiring</text>
+  <text x="40" y="70" font-size="14" fill="#6c757d">Waveshare RP2040-Zero, top view, USB-C up</text>
+
+  <!-- Jumper wires. Each is drawn over a white halo, so where one crosses another it hops over it. -->
+  <g fill="none" stroke-linejoin="round">
+    <!-- GP1 - GP4: port B TX to port A RX -->
+    <path d="M438 195 H600 Q610 195 610 205 V305 Q610 315 600 315 H438" stroke="#ffffff" stroke-width="10"/>
+    <path d="M438 195 H600 Q610 195 610 205 V305 Q610 315 600 315 H438" stroke="#1c7ed6" stroke-width="4.5"/>
+    <!-- GP0 - GP5: port A TX to port B RX -->
+    <path d="M438 155 H630 Q640 155 640 165 V345 Q640 355 630 355 H438" stroke="#ffffff" stroke-width="10"/>
+    <path d="M438 155 H630 Q640 155 640 165 V345 Q640 355 630 355 H438" stroke="#e8590c" stroke-width="4.5"/>
+    <!-- GP3 - GP6: port A RTS to port B CTS (optional) -->
+    <path d="M438 275 H660 Q670 275 670 285 V385 Q670 395 660 395 H438" stroke="#ffffff" stroke-width="10"/>
+    <path d="M438 275 H660 Q670 275 670 285 V385 Q670 395 660 395 H438" stroke="#ae3ec9" stroke-width="4.5" stroke-dasharray="10 6"/>
+    <!-- GP7 - GP2: port B RTS to port A CTS (optional) -->
+    <path d="M438 235 H690 Q700 235 700 245 V425 Q700 435 690 435 H438" stroke="#ffffff" stroke-width="10"/>
+    <path d="M438 235 H690 Q700 235 700 245 V425 Q700 435 690 435 H438" stroke="#0ca678" stroke-width="4.5" stroke-dasharray="10 6"/>
+  </g>
+
+  <!-- Board -->
+  <rect x="236" y="112" width="112" height="40" rx="11" fill="#b8bec8" stroke="#868e96" stroke-width="1.5"/>
+  <rect x="150" y="130" width="284" height="370" rx="16" fill="#1d4ea8" stroke="#163d84" stroke-width="2"/>
+  <rect x="252" y="122" width="80" height="14" rx="7" fill="#5c636e"/>
+  <text x="292" y="232" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">RP2040-Zero</text>
+
+  <rect x="196" y="292" width="36" height="36" rx="4" fill="#dee2e6" stroke="#adb5bd"/>
+  <circle cx="214" cy="310" r="10" fill="#f8f9fa" stroke="#adb5bd"/>
+  <text x="214" y="284" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">BOOT</text>
+  <rect x="352" y="292" width="36" height="36" rx="4" fill="#dee2e6" stroke="#adb5bd"/>
+  <circle cx="370" cy="310" r="10" fill="#f8f9fa" stroke="#adb5bd"/>
+  <text x="370" y="284" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">RESET</text>
+  <rect x="280" y="300" width="24" height="20" rx="2" fill="#ffffff" stroke="#ced4da"/>
+  <text x="292" y="342" font-size="10" fill="#c5d5f2" text-anchor="middle">LED</text>
+
+  <!-- Pads: left and right headers, bottom row -->
+  <g fill="#d9a520" stroke="#a87d10" stroke-width="1">
+    <circle cx="150" cy="155" r="10"/><circle cx="150" cy="195" r="10"/><circle cx="150" cy="235" r="10"/>
+    <circle cx="150" cy="275" r="10"/><circle cx="150" cy="315" r="10"/><circle cx="150" cy="355" r="10"/>
+    <circle cx="150" cy="395" r="10"/><circle cx="150" cy="435" r="10"/><circle cx="150" cy="475" r="10"/>
+    <circle cx="434" cy="155" r="10"/><circle cx="434" cy="195" r="10"/><circle cx="434" cy="235" r="10"/>
+    <circle cx="434" cy="275" r="10"/><circle cx="434" cy="315" r="10"/><circle cx="434" cy="355" r="10"/>
+    <circle cx="434" cy="395" r="10"/><circle cx="434" cy="435" r="10"/><circle cx="434" cy="475" r="10"/>
+    <circle cx="212" cy="500" r="10"/><circle cx="252" cy="500" r="10"/><circle cx="292" cy="500" r="10"/>
+    <circle cx="332" cy="500" r="10"/><circle cx="372" cy="500" r="10"/>
+  </g>
+  <g fill="#6b4f0e">
+    <circle cx="150" cy="155" r="4"/><circle cx="150" cy="195" r="4"/><circle cx="150" cy="235" r="4"/>
+    <circle cx="150" cy="275" r="4"/><circle cx="150" cy="315" r="4"/><circle cx="150" cy="355" r="4"/>
+    <circle cx="150" cy="395" r="4"/><circle cx="150" cy="435" r="4"/><circle cx="150" cy="475" r="4"/>
+    <circle cx="434" cy="155" r="4"/><circle cx="434" cy="195" r="4"/><circle cx="434" cy="235" r="4"/>
+    <circle cx="434" cy="275" r="4"/><circle cx="434" cy="315" r="4"/><circle cx="434" cy="355" r="4"/>
+    <circle cx="434" cy="395" r="4"/><circle cx="434" cy="435" r="4"/><circle cx="434" cy="475" r="4"/>
+    <circle cx="212" cy="500" r="4"/><circle cx="252" cy="500" r="4"/><circle cx="292" cy="500" r="4"/>
+    <circle cx="332" cy="500" r="4"/><circle cx="372" cy="500" r="4"/>
+  </g>
+
+  <!-- Silkscreen next to the pads, as printed on the board -->
+  <g font-size="12" fill="#e7efff">
+    <g text-anchor="start">
+      <text x="166" y="159">5V</text><text x="166" y="199">GND</text><text x="166" y="239">3V3</text>
+      <text x="166" y="279">29</text><text x="166" y="319">28</text><text x="166" y="359">27</text>
+      <text x="166" y="399">26</text><text x="166" y="439">15</text><text x="166" y="479">14</text>
+    </g>
+    <g text-anchor="end">
+      <text x="418" y="159">0</text><text x="418" y="199">1</text><text x="418" y="239">2</text>
+      <text x="418" y="279">3</text><text x="418" y="319">4</text><text x="418" y="359">5</text>
+      <text x="418" y="399">6</text><text x="418" y="439">7</text><text x="418" y="479">8</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="212" y="484">13</text><text x="252" y="484">12</text><text x="292" y="484">11</text>
+      <text x="332" y="484">10</text><text x="372" y="484">9</text>
+    </g>
+  </g>
+
+  <!-- Unused pins -->
+  <g font-size="13" fill="#adb5bd" text-anchor="end">
+    <text x="130" y="160">5V</text><text x="130" y="200">GND</text><text x="130" y="240">3V3</text>
+    <text x="130" y="280">GP29</text><text x="130" y="320">GP28</text><text x="130" y="360">GP27</text>
+    <text x="130" y="400">GP26</text><text x="130" y="440">GP15</text><text x="130" y="480">GP14</text>
+  </g>
+  <g font-size="13" fill="#adb5bd" text-anchor="middle">
+    <text x="212" y="530">GP13</text><text x="252" y="530">GP12</text><text x="292" y="530">GP11</text>
+    <text x="332" y="530">GP10</text><text x="372" y="530">GP9</text>
+  </g>
+
+  <!-- Right header: what each pin is -->
+  <g font-size="14">
+    <text x="456" y="147"><tspan font-weight="700" fill="#212529">GP0</tspan><tspan x="496" fill="#495057">port A TX</tspan></text>
+    <text x="456" y="187"><tspan font-weight="700" fill="#212529">GP1</tspan><tspan x="496" fill="#495057">port A RX</tspan></text>
+    <text x="456" y="227"><tspan font-weight="700" fill="#212529">GP2</tspan><tspan x="496" fill="#495057">port A CTS</tspan></text>
+    <text x="456" y="267"><tspan font-weight="700" fill="#212529">GP3</tspan><tspan x="496" fill="#495057">port A RTS</tspan></text>
+    <text x="456" y="307"><tspan font-weight="700" fill="#212529">GP4</tspan><tspan x="496" fill="#495057">port B TX</tspan></text>
+    <text x="456" y="347"><tspan font-weight="700" fill="#212529">GP5</tspan><tspan x="496" fill="#495057">port B RX</tspan></text>
+    <text x="456" y="387"><tspan font-weight="700" fill="#212529">GP6</tspan><tspan x="496" fill="#495057">port B CTS</tspan></text>
+    <text x="456" y="427"><tspan font-weight="700" fill="#212529">GP7</tspan><tspan x="496" fill="#495057">port B RTS</tspan></text>
+    <text x="456" y="480"><tspan font-weight="700" fill="#adb5bd">GP8</tspan><tspan x="496" fill="#adb5bd">free</tspan></text>
+  </g>
+
+  <!-- Legend -->
+  <text x="750" y="160" font-size="15" font-weight="700" fill="#212529">Jumpers</text>
+  <g font-size="13">
+    <line x1="750" y1="191" x2="790" y2="191" stroke="#e8590c" stroke-width="4.5"/>
+    <text x="802" y="188" font-weight="700" fill="#212529">GP0 – GP5</text>
+    <text x="802" y="206" fill="#495057">port A TX → port B RX</text>
+
+    <line x1="750" y1="251" x2="790" y2="251" stroke="#1c7ed6" stroke-width="4.5"/>
+    <text x="802" y="248" font-weight="700" fill="#212529">GP4 – GP1</text>
+    <text x="802" y="266" fill="#495057">port B TX → port A RX</text>
+
+    <line x1="750" y1="311" x2="790" y2="311" stroke="#ae3ec9" stroke-width="4.5" stroke-dasharray="10 6"/>
+    <text x="802" y="308" font-weight="700" fill="#212529">GP3 – GP6</text>
+    <text x="802" y="326" fill="#495057">port A RTS → port B CTS</text>
+
+    <line x1="750" y1="371" x2="790" y2="371" stroke="#0ca678" stroke-width="4.5" stroke-dasharray="10 6"/>
+    <text x="802" y="368" font-weight="700" fill="#212529">GP7 – GP2</text>
+    <text x="802" y="386" fill="#495057">port B RTS → port A CTS</text>
+
+    <text x="750" y="436" fill="#495057">Solid: always needed.</text>
+    <text x="750" y="456" fill="#495057">Dashed: only for RTS/CTS</text>
+    <text x="750" y="474" fill="#495057">flow control (<tspan font-family="Consolas, Menlo, monospace">flow</tspan> command).</text>
+    <text x="750" y="500" fill="#495057">No ground wire: both ports</text>
+    <text x="750" y="518" fill="#495057">share the board's ground.</text>
+  </g>
+</svg>

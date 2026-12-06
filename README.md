@@ -19,6 +19,8 @@ frame, and shows what goes over the line. From Python it is driven by the
 
 ## Hardware
 
+![Jumpers on the RP2040-Zero: GP0-GP5 and GP4-GP1 for the UART, GP3-GP6 and GP7-GP2 for RTS/CTS](docs/wiring.svg)
+
 The board is a **Waveshare RP2040-Zero**. Two jumpers go on the right-hand
 header, where pins GP0 through GP8 run in a row; use female-to-female wires or
 solder them in (they are soldered on the test setup):
