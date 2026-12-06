@@ -1,6 +1,7 @@
 # usbcomcross
 
-Two COM ports on one board, connected by a real UART. Plug in a single cable
+Two COM ports on one board, a [Waveshare RP2040-Zero](https://www.waveshare.com/rp2040-zero.htm)
+(about $4–6 from Waveshare or LCSC), connected by a real UART. Plug in a single cable
 and a pair of ports appears on the host: whatever is written to one is read
 from the other, and vice versa.
 
