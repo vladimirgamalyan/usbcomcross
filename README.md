@@ -134,8 +134,13 @@ The result is `firmware/build/usbcomcross.uf2`.
 pwsh tools/flash.ps1
 ```
 
-The script waits for the board to show up as the `RPI-RP2` volume and copies
-the `.uf2` onto it. The board enters BOOTSEL when you hold BOOT for more than
+The script waits for the board to show up as the `RPI-RP2` volume, copies the
+`.uf2` onto it and checks the result: the volume must go away (the board has
+left BOOTSEL) and the board must come back as `1209:C0C5`. If the board stays
+in BOOTSEL, which happens when the copy starts before the volume is ready, the
+script copies again, up to three times. It exits with an error instead of
+reporting success when the board never leaves BOOTSEL or doesn't come back up.
+For another firmware pass `-Uf2 <file>` and `-DeviceId ''`. The board enters BOOTSEL when you hold BOOT for more than
 three seconds, when you send `bootsel` to the control port, or when you hold
 BOOT while plugging in the cable. The board can't be bricked: the bootloader is
 in ROM.
