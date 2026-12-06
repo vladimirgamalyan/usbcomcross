@@ -1,0 +1,34 @@
+[project]
+name = "comcross"
+version = "0.4.0"
+description = "Library and CLI for the usbcomcross board: a pair of COM ports on a real UART with faults on command"
+readme = "README.md"
+authors = [{ name = "Vladimir Gamalyan" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+comcross = "comcross.cli:main"
+
+# The comcross and comcross_board fixtures appear in pytest automatically once the package is installed.
+[project.entry-points.pytest11]
+comcross = "comcross.pytest_plugin"
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "host"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]

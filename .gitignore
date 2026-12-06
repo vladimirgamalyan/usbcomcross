@@ -1,0 +1,11 @@
+# Firmware build; CMake also puts the downloaded picotool here
+firmware/build/
+
+# Python
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Windows and tools
+__pycache__/
+*.lnk
